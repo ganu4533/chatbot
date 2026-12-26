@@ -48,6 +48,6 @@ A chatbot designed to assist users with inquiries about the college, including d
 
 For any queries or issues, please contact:
 
-- **Name**: Tinu C Mathew
+- **Name**: Ganesh Phadtare
 - **Email**: [gphadtare8818@gmail.com]
 - **GitHub**: [https://github.com/ganu4533](https://github.com/ganu4533)
